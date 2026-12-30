@@ -353,6 +353,7 @@ This list is intentionally selective. It favors resources that help developers u
 - [Agenta](https://agenta.ai/) - Open-source platform for prompt management, evaluation, and production monitoring.
 - [Maxim AI](https://www.getmaxim.ai/) - Evaluation and observability platform for shipping AI products with quality checks.
 - [OpenAI Downtime Monitor](https://status.portkey.ai/) - Public status and latency tracker for major LLM APIs.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Matches observed steps across agent missions so developers can trace a change in reported token usage to a specific workflow step.
 
 ### Security, Privacy, and Guardrails
 
